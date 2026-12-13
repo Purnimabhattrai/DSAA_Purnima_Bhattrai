@@ -31,6 +31,13 @@ The following table provides direct access to each assignment.
 | 01 | Difference Between KDD and Data Mining | [View Assignment](Assignment1.md) |
 | 02 | Difference Between Structured Dataset and Unstructured Dataset | [View Assignment](Assignment2.md) |
 | 03 | Normalization and Standardization in Data Science | [View Assignment](Assignment3.md) |
+| 04 | Difference Between Normal Distribution and Binomial Distribution | [View Assignment](Assignment4.md) |
+| 05 | Probability Density Function (PDF) and Cumulative Distribution Function (CDF) | [View Assignment](Assignment5.md) |
+| 06 | Point Biserial Correlation with Numerical Example | [View Assignment](Assignment6.md) |
+| 07 | Analysis of Variance (ANOVA) | [View Assignment](Assignment7.md) |
+| 08 | Numericals on P-value, T-value and Chi-Square Test | [View Assignment](Assignment8.md) |
+| 09 | Linear Regression | [View Assignment](Assignment9.md) |
+| 10 | Numerical on Multivariate Linear Regression | [View Assignment](Assignment10.md) |
 
 ---
 
@@ -49,8 +56,32 @@ DSAA_Purnima_Bhattrai/
 ├── Assignment2.md
 │   └── Structured and Unstructured Dataset
 │
-└── Assignment3.md
-    └── Normalization and Standardization
+├── Assignment3.md
+│   └── Normalization and Standardization
+│
+├── Assignment4.md
+│   └── Normal vs Binomial Distribution
+│
+├── Assignment5.md
+│   └── PDF and CDF
+│
+├── Assignment6.md
+│   └── Point Biserial Correlation
+│
+├── Assignment7.md
+│   └── ANOVA
+│
+├── Assignment8.md
+│   └── P-value, T-value and Chi-Square Numericals
+│
+├── Assignment9.md
+│   └── Linear Regression
+│
+├── Assignment10.md
+│   └── Multivariate Linear Regression
+│
+└── images/
+    └── Graphs used in Assignments 4 and 5
 ```
 
 ---
