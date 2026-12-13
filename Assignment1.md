@@ -125,3 +125,13 @@ The discovered pattern can help the company recommend related products to custom
 KDD and Data Mining are closely related concepts in Data Science. KDD is the complete process of discovering useful knowledge from large datasets, whereas Data Mining is one of its major steps that focuses on identifying hidden patterns and relationships.
 
 In simple terms, Data Mining is a part of KDD, and KDD provides the overall framework for converting raw data into meaningful knowledge.
+
+---
+
+<div align="center">
+
+**Submitted by: Purnima Bhattrai**
+
+Roll No. 231329 | BE Computer Engineering | Data Science and Analytics
+
+</div>

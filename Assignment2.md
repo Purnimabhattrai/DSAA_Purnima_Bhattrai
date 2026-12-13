@@ -165,3 +165,13 @@ Structured and unstructured datasets are two important types of data used in Dat
 Structured data follows a predefined format and is easier to store, search, and analyze. Unstructured data does not follow a fixed format and can contain different types of information such as text, images, audio, and videos.
 
 Both types have their own advantages, disadvantages, and applications. In modern Data Science, organizations often use both structured and unstructured data to extract meaningful information and make better decisions.
+
+---
+
+<div align="center">
+
+**Submitted by: Purnima Bhattrai**
+
+Roll No. 231329 | BE Computer Engineering | Data Science and Analytics
+
+</div>

@@ -216,3 +216,13 @@ Normalization scales numerical data into a specific range, usually between 0 and
 Both techniques help reduce the influence of different feature scales and improve the performance of suitable Machine Learning algorithms.
 
 The choice between them depends on the dataset, the presence of outliers, and the requirements of the Machine Learning algorithm.
+
+---
+
+<div align="center">
+
+**Submitted by: Purnima Bhattrai**
+
+Roll No. 231329 | BE Computer Engineering | Data Science and Analytics
+
+</div>

@@ -12,7 +12,7 @@ In statistics, probability distributions help us understand how data is spread a
 
 | Normal Distribution | Binomial Distribution |
 |---|---|
-| ![Normal Distribution](https://github.com/adhikari-arpan/DSAA_Arpan_Adhikari/raw/main/images/normal_distribution.svg) | ![Binomial Distribution](https://github.com/adhikari-arpan/DSAA_Arpan_Adhikari/raw/main/images/binomial_distribution.svg) |
+| ![Normal Distribution](images/normal_distribution.svg) | ![Binomial Distribution](images/binomial_distribution.svg) |
 | It has a smooth, bell-shaped curve that is symmetric around the mean. | It is represented using separate bars showing the probability of different numbers of successes. |
 
 The main difference can be understood from their graphs. Normal Distribution shows how continuous values are spread, whereas Binomial Distribution shows the probability of getting different numbers of successes.
@@ -36,33 +36,33 @@ The main difference can be understood from their graphs. Normal Distribution sho
 
 The probability density function of Normal Distribution is:
 
-\[
+```math
 f(x)=\frac{1}{\sigma\sqrt{2\pi}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}
-\]
+```
 
 Where:
 
-- \(x\) = Value of the variable.
-- \(\mu\) = Mean of the distribution.
-- \(\sigma\) = Standard deviation.
-- \(\pi\) = Mathematical constant (approximately 3.1416).
-- \(e\) = Euler's number (approximately 2.7183).
+- $x$ = Value of the variable.
+- $\mu$ = Mean of the distribution.
+- $\sigma$ = Standard deviation.
+- $\pi$ = Mathematical constant (approximately 3.1416).
+- $e$ = Euler's number (approximately 2.7183).
 
 ### 2. Binomial Distribution
 
 The probability mass function of Binomial Distribution is:
 
-\[
+```math
 P(X=x)=\binom{n}{x}p^x(1-p)^{n-x}
-\]
+```
 
 Where:
 
-- \(n\) = Total number of trials.
-- \(x\) = Number of successful outcomes.
-- \(p\) = Probability of success in one trial.
-- \(1-p\) = Probability of failure.
-- \(\binom{n}{x}\) = Number of ways to get \(x\) successes in \(n\) trials.
+- $n$ = Total number of trials.
+- $x$ = Number of successful outcomes.
+- $p$ = Probability of success in one trial.
+- $1-p$ = Probability of failure.
+- $\binom{n}{x}$ = Number of ways to get $x$ successes in $n$ trials.
 
 ## Conclusion
 
@@ -73,3 +73,13 @@ Normal Distribution is mainly used for continuous data, where values are spread 
 On the other hand, Binomial Distribution is used when we need to count the number of successes in a fixed number of trials. For example, finding the probability of getting 5 heads when a coin is tossed 10 times.
 
 Therefore, the main difference is that **Normal Distribution deals with continuous measurements, whereas Binomial Distribution deals with counting the number of successes in repeated trials.**
+
+---
+
+<div align="center">
+
+**Submitted by: Purnima Bhattrai**
+
+Roll No. 231329 | BE Computer Engineering | Data Science and Analytics
+
+</div>
